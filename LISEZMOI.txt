@@ -1,0 +1,6 @@
+Chiffrage réno 1.0.1 — version autonome (PWA)
+
+Ce dossier contient l'appli complète. Pour l'installer sur Android et sur PC,
+mettez ce dossier en ligne sur GitHub Pages (gratuit) en suivant la notice
+d'installation fournie à côté de l'archive. Sur PC, vous pouvez aussi ouvrir
+index.html directement dans Chrome ou Edge (sans installation ni mode hors-ligne).
